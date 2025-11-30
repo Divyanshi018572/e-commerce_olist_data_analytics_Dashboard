@@ -81,4 +81,8 @@ Desktop.ini
 
 # --- Vercel / Netlify ---
 .vercel/
+<<<<<<< HEAD
 .netlify/
+=======
+.netlify/
+>>>>>>> 428e92b8a67999d58ee1a26727b80027ee77337c
